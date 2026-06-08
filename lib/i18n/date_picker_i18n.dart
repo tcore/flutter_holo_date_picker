@@ -54,6 +54,8 @@ part 'strings_pl.dart';
 
 part 'strings_sr.dart';
 
+part 'strings_uk.dart';
+
 abstract class _StringsI18n {
   const _StringsI18n();
 
@@ -154,6 +156,9 @@ enum DateTimePickerLocale {
 
   /// Serbian (SR)
   sr,
+
+  /// Ukrainian (UK)
+  uk,
 }
 
 /// Default value of date locale
@@ -188,26 +193,30 @@ const Map<DateTimePickerLocale, _StringsI18n> datePickerI18n = {
   DateTimePickerLocale.cz: const _StringsCz(),
   DateTimePickerLocale.pl: const _StringsPl(),
   DateTimePickerLocale.sr: const _StringsSr(),
+  DateTimePickerLocale.uk: const _StringsUk(),
 };
 
 class DatePickerI18n {
   /// Get done button text
   static String getLocaleDone(DateTimePickerLocale locale) {
-    _StringsI18n i18n = datePickerI18n[locale] ??
+    _StringsI18n i18n =
+        datePickerI18n[locale] ??
         datePickerI18n[DATETIME_PICKER_LOCALE_DEFAULT]!;
     return i18n.getDoneText();
   }
 
   /// Get cancel button text
   static String getLocaleCancel(DateTimePickerLocale locale) {
-    _StringsI18n i18n = datePickerI18n[locale] ??
+    _StringsI18n i18n =
+        datePickerI18n[locale] ??
         datePickerI18n[DATETIME_PICKER_LOCALE_DEFAULT]!;
     return i18n.getCancelText();
   }
 
   /// Get locale month array
   static List<String> getLocaleMonths(DateTimePickerLocale? locale) {
-    _StringsI18n i18n = datePickerI18n[locale!] ??
+    _StringsI18n i18n =
+        datePickerI18n[locale!] ??
         datePickerI18n[DATETIME_PICKER_LOCALE_DEFAULT]!;
     List<String> months = i18n.getMonths();
     if (months.isNotEmpty) {
@@ -217,9 +226,12 @@ class DatePickerI18n {
   }
 
   /// Get locale week array
-  static List<String>? getLocaleWeeks(DateTimePickerLocale? locale,
-      [bool isFull = true]) {
-    _StringsI18n? i18n = datePickerI18n[locale!] ??
+  static List<String>? getLocaleWeeks(
+    DateTimePickerLocale? locale, [
+    bool isFull = true,
+  ]) {
+    _StringsI18n? i18n =
+        datePickerI18n[locale!] ??
         datePickerI18n[DATETIME_PICKER_LOCALE_DEFAULT];
     if (isFull) {
       List<String> weeks = i18n!.getWeeksFull();
