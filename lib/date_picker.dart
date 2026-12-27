@@ -92,6 +92,12 @@ class DatePicker {
       case 'pl':
         return DateTimePickerLocale.pl;
 
+      case 'uk':
+        return DateTimePickerLocale.uk;
+
+      case 'bg':
+        return DateTimePickerLocale.bg;
+
       default:
         return DateTimePickerLocale.en_us;
     }

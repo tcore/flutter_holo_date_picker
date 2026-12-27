@@ -55,6 +55,7 @@ part 'strings_pl.dart';
 part 'strings_sr.dart';
 
 part 'strings_uk.dart';
+part 'strings_bg.dart';
 
 abstract class _StringsI18n {
   const _StringsI18n();
@@ -159,6 +160,9 @@ enum DateTimePickerLocale {
 
   /// Ukrainian (UK)
   uk,
+
+  /// Bulgarian (BG)
+  bg,
 }
 
 /// Default value of date locale
@@ -194,6 +198,7 @@ const Map<DateTimePickerLocale, _StringsI18n> datePickerI18n = {
   DateTimePickerLocale.pl: const _StringsPl(),
   DateTimePickerLocale.sr: const _StringsSr(),
   DateTimePickerLocale.uk: const _StringsUk(),
+  DateTimePickerLocale.bg: const _StringsBg(),
 };
 
 class DatePickerI18n {
