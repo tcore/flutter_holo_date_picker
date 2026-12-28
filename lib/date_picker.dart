@@ -101,6 +101,9 @@ class DatePicker {
       case 'el':
         return DateTimePickerLocale.el;
 
+      case 'sk':
+        return DateTimePickerLocale.sk;
+
       default:
         return DateTimePickerLocale.en_us;
     }
